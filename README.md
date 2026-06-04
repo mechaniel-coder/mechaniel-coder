@@ -1,7 +1,9 @@
-# Hey, I'm Daniel — mechaniel-coder 👋
+﻿# Hey, I'm Daniel — mechaniel-coder 👋
 
 **Full-Stack Engineer · AI Architect · Security Researcher**  
 📍 Los Angeles, CA &nbsp;·&nbsp; 15+ years in the industry
+
+### 👉 [mechaniel-coder.github.io — Portfolio & Projects](https://mechaniel-coder.github.io)
 
 ---
 
