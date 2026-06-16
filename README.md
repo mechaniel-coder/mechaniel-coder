@@ -29,15 +29,20 @@
 
 | Project | What it does |
 |---|---|
+| [WorkVault](https://github.com/mechaniel-coder/workvault) | Local-first contractor platform — contracts, time, invoices · [live app](https://workvault.netlify.app) |
+| [DeviceMesh](https://github.com/mechaniel-coder/devicemesh) | P2P distributed compute mesh across desktop and mobile agents |
+| [NetWatch](https://github.com/mechaniel-coder/netwatch) | Real-time infrastructure monitoring with Go agents & WebSocket dashboard |
+| [ShadowScan](https://github.com/mechaniel-coder/shadowscan) | Async Rust network recon — port scan, banner grab, CVE lookup |
+| [ADRecon](https://github.com/mechaniel-coder/adrecon) | .NET 8 Active Directory security auditor with risk-scored reports |
 | [Diagnostic Platform](https://github.com/mechaniel-coder/diagnostic-platform) | 140+ rules engine for system health diagnostics |
 | [CertSentry](https://github.com/mechaniel-coder/certsentry) | SSL/TLS cert monitoring with automated alerts |
-| [NetWatch](https://github.com/mechaniel-coder/netwatch) | Real-time network traffic analysis & anomaly detection |
-| [Jarvis](https://github.com/mechaniel-coder/jarvis) | AI assistant platform with tool-use and memory |
+| [Jarvis](https://github.com/mechaniel-coder/jarvis) | Voice-activated AI automation platform with plugin system |
 | [FlagForge](https://github.com/mechaniel-coder/flagforge) | Feature flag management service |
-| [TicketFlow](https://github.com/mechaniel-coder/ticketflow) | Event-driven support ticketing system |
+| [TicketFlow](https://github.com/mechaniel-coder/ticketflow) | ITSM support ticketing with SLA tracking |
 | [CartQL](https://github.com/mechaniel-coder/cartql) | GraphQL-native e-commerce cart API |
-| [HookPost](https://github.com/mechaniel-coder/hookpost) | Reliable webhook delivery and retry service |
-| [Haptic Mod System](https://github.com/mechaniel-coder/haptic-mod-system) | Custom haptic feedback engine for game peripherals |
+| [HookPost](https://github.com/mechaniel-coder/hookpost) | Webhook relay with queue, retry, and HMAC signing |
+| [Haptic Mod System](https://github.com/mechaniel-coder/haptic-mod-system) | Game-server mod management with sandboxed test orchestrator |
+| [mcdonalds-denton-house-mlo](https://github.com/mechaniel-coder/mcdonalds-denton-house-mlo) | FiveM MLO — historic Denton House McDonald's map resource |
 
 ---
 
